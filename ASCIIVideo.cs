@@ -13,6 +13,7 @@ using System.Drawing;
 using System.Text;
 
 //Pakai package SFML.NET, EmguCV dari Package NuGet di Visual Studio
+
 namespace ASCIIVideo
 {
     internal class Program
