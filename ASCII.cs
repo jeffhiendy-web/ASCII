@@ -7,7 +7,7 @@ using Emgu.CV.Structure;
 using System.Drawing;
 using System.Text;
 
-//Note: EmguCV itu package NuGet Visual Studio harus diinstal dulu packagenya
+//Note: Perlu install EmguCV dari NuGet Package Manager buat Visual Studio
 
 namespace ASCII
 {
